@@ -1,13 +1,13 @@
-# Transformer from Scratch — English→Japanese Translation
+# Transformer for English→Japanese Translation
 
 > Course project from **Multimodal Intelligent System Design (MISD)**, The University of Tokyo, School of Engineering (Fall 2026), done during my exchange from INSA Lyon.
 >
-> **What is in this repository:** my report and my results. The assignment's starter code, tests and data pipeline were provided by the course and are **not** published here; I implemented the core components described below inside that framework and ran all experiments myself.
+> **What is in this repository:** my report and my results. The assignment's starter code, tests and data pipeline were provided by the course and are **not** published here; The missing components were coded with heavy help from AI coding assistants; my own work was mainly running the experiments, designing the ablations, analysing the results and writing the report.
 
 ## Summary
-I implemented an encoder–decoder Transformer **from scratch in PyTorch** (no model libraries) and trained it for English→Japanese machine translation on my own laptop GPU (RTX 3060, 6 GB).
+An encoder–decoder Transformer written in plain PyTorch (no model libraries), trained for English→Japanese machine translation on my own laptop GPU (RTX 3060, 6 GB).
 
-**Components I implemented:** scaled dot-product and multi-head attention, causal and padding masks, **RoPE** (rotary position embeddings), **RMSNorm**, **SwiGLU** feed-forward, pre-norm encoder/decoder layers, the full model and greedy decoding. All 32 unit tests of the course pass.
+**Components completed in the course framework:** scaled dot-product and multi-head attention, causal and padding masks, **RoPE** (rotary position embeddings), **RMSNorm**, **SwiGLU** feed-forward, pre-norm encoder/decoder layers, the full model and greedy decoding. All 32 unit tests of the course pass.
 
 ## Results
 | Model | Parameters | Test BLEU | Test chrF |
